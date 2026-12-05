@@ -1,0 +1,16 @@
+{
+  "source": "NASA POWER daily point API; gridded meteorological estimates, not field observations",
+  "source_url": "https://power.larc.nasa.gov/api/temporal/daily/point?parameters=T2M_MAX,T2M_MIN,PRECTOTCORR&community=AG&longitude=74.3587&latitude=31.5204&start=20231115&end=20240427&format=JSON&time-standard=LST",
+  "retrieved_date": "2026-12-05",
+  "time_standard": "LST",
+  "requested_latitude": 31.5204,
+  "requested_longitude": 74.3587,
+  "start": "2023-11-15",
+  "end": "2024-04-27",
+  "days": 165,
+  "raw_sha256": "f243eb5f119e8406fd719a536af7c0efb25740ef694aadedd21b1d0a45ddaca7",
+  "derived_sha256": "d09fa48e1dc948b8d880547c2d7197947cccfd1f60f1ead86ca79e515e8f9fd9",
+  "et0": "Hargreaves, FAO-56 eq.52 with Ra eq.21 converted by 0.408; uncalibrated",
+  "crop": "Illustrative wheat: Kc 0.3/1.15/0.25, stages 25/35/65/40 days; not observed phenology",
+  "missing_data": "Reject missing/fill/non-finite data; no imputation"
+}
