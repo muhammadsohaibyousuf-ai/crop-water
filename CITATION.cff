@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this software using the metadata below. Implementation and review were AI-assisted; see the README for scope and limitations."
+title: "Crop-water: Daily soil-water balance and irrigation policy experiments"
+authors:
+  - family-names: "Yousuf"
+    given-names: "Muhammad Sohaib"
+version: "1.0.0"
+date-released: "2026-12-06"
+license: MIT
+repository-code: "https://github.com/muhammadsohaibyousuf-ai/crop-water"
+url: "https://github.com/muhammadsohaibyousuf-ai/crop-water"
+abstract: >-
+  Educational Python software for daily root-zone water balance and irrigation
+  policy experiments. Includes a 165-day NASA POWER Lahore weather case study,
+  a finite search of 168 irrigation-policy candidates, 27 sensitivity scenarios,
+  reproducible reports, and numerical verification against published FAO
+  examples. Implementation and review were AI-assisted. Agricultural scenario
+  assumptions have not been calibrated or validated against field observations.
+keywords:
+  - soil-water balance
+  - irrigation
+  - scientific computing
+  - reproducibility
+  - computational mathematics

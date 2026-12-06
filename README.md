@@ -148,6 +148,17 @@ GitHub Actions runs checks on Linux and Windows, with Python 3.10 and 3.12.
 See [methods and equations](docs/METHODS.md), [data provenance](data/README.md),
 [verification details](docs/VERIFICATION.md), and [release notes](CHANGELOG.md).
 
+## Cite this software
+
+Yousuf, M. S. (2026). *Crop-water: Daily soil-water balance and irrigation policy
+experiments* (Version 1.0.0) [Computer software]. GitHub.
+https://github.com/muhammadsohaibyousuf-ai/crop-water
+
+Use **Cite this repository** on GitHub for APA/BibTeX metadata, or read
+[CITATION.cff](CITATION.cff) and the [citation and academic-use notes](docs/CITING.md).
+This is a public software output with AI-assisted implementation and review,
+not a peer-reviewed paper. No DOI has been issued for it yet.
+
 ## Scope
 
 This is educational research software, **not a calibrated field-management
